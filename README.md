@@ -1,2 +1,2 @@
-# trabajo
-trabajo de programacion de software
+# fase de fronted
+trabajo de cambios visuales en una página 
